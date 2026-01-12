@@ -5,7 +5,9 @@ This project presents an interactive Tableau dashboard analyzing Airbnb listings
 # Technical Stack
 
 Visualization Tool: Tableau Public
+
 Primary Techniques: Geographic mapping, time series analysis, statistical aggregation, interactive filtering
+
 Dashboard Features: Cross-filtering, drill-down capabilities, responsive design
 
 # Dataset Metadata
