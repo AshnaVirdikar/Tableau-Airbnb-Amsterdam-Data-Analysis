@@ -12,15 +12,22 @@ Dashboard Features: Cross-filtering, drill-down capabilities, responsive design
 
 # Dataset Metadata
 Source: Airbnb Amsterdam listings data (2024) 
+
 Records: 2,900+ active listings 
+
 Fields: Bedrooms, price, neighborhood, location coordinates, availability, revenue metrics
 
 # Key Performance Indicators (KPIs)
 Average Price by Bedrooms: Ranges from €202.80 (1-bedroom) to €1,133 (10-bedroom)
+
 Total Listings: 2,900+ properties analyzed across Amsterdam
+
 Bedroom Distribution: 1-bedroom properties dominate with 1,537 listings (53% of market)
+
 Projected Annual Revenue: Approximately €20M across all listings
+
 Price Range by Neighborhood: €190-€330 average across different areas
+
 Most Expensive Neighborhoods: Oud-Noord (€293), De Pijp-Rivierenbuurt (€281), Oostelijk Havengebebied (€190)
 
 # Features
