@@ -72,7 +72,11 @@ Growth trajectory: Flat revenue line through 2025 suggests market saturation
 # Conclusions
 This Airbnb Amsterdam analysis reveals several strategic insights about the short-term rental market:
 Market Dominance of Small Units: Over half of Amsterdam's Airbnb inventory consists of 1-bedroom properties, catering primarily to couples and solo travelers. This reflects both Amsterdam's housing stock and tourist demographics.
+
 Untapped Luxury Segment: The extreme scarcity of large properties (5+ bedrooms) combined with premium pricing suggests an underserved market for group travelers and families willing to pay significantly more per night.
+
 Neighborhood Pricing Stratification: Clear pricing tiers exist across Amsterdam's neighborhoods, with central and waterfront areas commanding 30-50% premiums over peripheral neighborhoods. This creates opportunities for value-conscious travelers and investors.
+
 Pricing Efficiency: The linear relationship between bedrooms and price (up to 6 bedrooms) suggests a rational market where hosts price based on capacity rather than speculative premiums.
+
 Market Maturity: Stable revenue projections and consistent listing distribution indicate Amsterdam's Airbnb market has reached equilibrium, with limited room for explosive growth but strong fundamentals for sustained performance.
