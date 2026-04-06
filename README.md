@@ -1,4 +1,4 @@
-# Tableau-Airbnb-Amsterdam-Data-Analysis Dashboard
+# Airbnb Amsterdam Market Analysis Dashboard
 # Project Overview
 This project presents an interactive Tableau dashboard analyzing Airbnb listings in Amsterdam for 2024. The visualization explores pricing patterns, bedroom distribution, neighborhood comparisons, and revenue projections across Amsterdam's diverse accommodation market. The dashboard provides stakeholders with actionable insights into the short-term rental landscape of one of Europe's most popular tourist destinations.
 
